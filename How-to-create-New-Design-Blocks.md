@@ -21,7 +21,7 @@ The Froala Design Blocks are built on Bootstrap 4. The content of a design block
 - Design blocks must be responsive. Not only columns, but also the utilities classes can be used for specific breakpoints.
 
 ## Froala Design Blocks styling
-In the Froala Design Blocks there are some predefined classes for button styles. These classes are `.btn`, `.btn-empty`, `.btn-black`, `.btn-white`, `.btn-shadow`, `.btn-round`. All buttons must have the `.btn` class. The other classes can be used for styling purposes, either alone or combined. An example with this button styles can be seen in the `css.html` file from [localhost:8001/css.html](http://localhost:8001/css.html).
+In the Froala Design Blocks there are some predefined classes for button styles. These classes are `.btn`, `.btn-empty`, `.btn-black`, `.btn-white`, `.btn-shadow`, `.btn-round`. All buttons must have the `.btn` class. The other classes can be used for styling purposes, either alone or combined. An example with this button styles can be seen in the [`css.html` file](https://github.com/froala/design-blocks/blob/dev/src/html/css.html).
 
 ## Need more?
 If you think that this guide needs more information or it can be improved, please open an [issue](https://github.com/froala/design-blocks/issues) with your questions or suggestions.
